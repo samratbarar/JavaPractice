@@ -24,7 +24,7 @@ public class SelectionSorting {
             }
             int temp = arr[i];
             arr[i] = arr[smallest];
-            arr[smallest] = arr[i];
+            arr[smallest] = temp;
         }
 
         for (int i = 0; i < arr.length; i++) {
